@@ -1,0 +1,11 @@
+// Realizar un programa uqe calcule el area y el perimetro de un rectangulo, donde se le pide a al usuario que ingrese la base y la altura.}
+ESCRIBIR "PROGRAMA QUE CALCULA EL AREA DE UN RECTANGULO"
+ESCRIBIR "."
+ESCRIBIR "."
+ESCRIBIR "DIGITE EL VALOR DE LA BASE"
+LEER BASE
+ESCRIBIR "DIGITE EL VALOR DE LA ALTURA"
+LEER ALTURA
+RESULTADO = (BASE * ALTURA)
+ESCRIBIR "EL RECTANGULO DE BASE " ,BASE, " Y DE ALTURA " ,ALTURA, " TIENE UN AREA DE " ,RESULTADO
+FINPROCESO
